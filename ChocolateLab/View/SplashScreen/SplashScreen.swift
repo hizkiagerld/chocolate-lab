@@ -26,7 +26,7 @@ struct SplashScreen: View {
                     .foregroundStyle(Color("TitleTextSplash"))
                 
                 
-                Text("Let’s make your own\nchocolate snacks!")
+                Text("Make your own\nchocolate snacks!")
                     .font(.system(size: 24))
                     .foregroundStyle(Color("TextSplash"))
                     .multilineTextAlignment(.center)

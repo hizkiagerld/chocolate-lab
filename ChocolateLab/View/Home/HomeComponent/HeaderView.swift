@@ -8,26 +8,31 @@
 import SwiftUI
 
 struct HeaderView: View {
+    @State private var isShowingAddView: Bool = false
+    
     var body: some View {
-        HStack (spacing: 20) {
+        HStack (spacing: 15) {
             Image(systemName: "person.crop.circle.fill")
                 .resizable()
                 .frame(width: 45, height: 45)
                 .foregroundColor(.black)
             
-            Text("What are you craving?")
-                .font(.system(size: 32))
+            Text("What will you bake today?")
+                .font(.title2)
                 .fontWeight(.bold)
                 .foregroundColor(Color("Sephia Primary"))
-                .lineLimit(1)
-                .minimumScaleFactor(0.5)
             
-            Spacer()
             
-            Image(systemName: "bell.circle.fill")
-                .font(.system(size: 32))
-                .font(.title2)
-                .foregroundColor(Color(red: 0.1, green: 0.1, blue: 0.1))
+            Button(action: {
+                isShowingAddView = true
+            }) {
+                Image(systemName: "plus.circle.fill")
+                    .font(.system(size: 32))
+                    .foregroundColor(Color("Sephia Primary"))
+            }
+            .sheet(isPresented: $isShowingAddView){
+                AddCustomView()
+            }
         }
         .padding(.top, 10)
     }

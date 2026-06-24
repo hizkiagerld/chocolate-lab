@@ -1,3 +1,10 @@
+//
+//  HomeView.swift
+//  ChocolateLab
+//
+//  Created by Hizkia Gerald Garibaldi on 19/06/26.
+//
+
 import SwiftUI
 
 struct HomeView: View {
@@ -9,7 +16,7 @@ struct HomeView: View {
                     VStack(spacing: 0){
                         HeaderView()
                             .padding(.horizontal, 10)
-                            .padding(.bottom, 15)
+                            .padding(.bottom, 10)
                         
                         SearchBarView()
                             .padding(.horizontal, 10)
@@ -21,6 +28,8 @@ struct HomeView: View {
                                     .padding(.bottom, 10)
                                 
                                 TopRecipesSectionView()
+                                
+                                LatestRecipesView()
                             }
                             .padding(.horizontal, 10)
                         }

@@ -24,7 +24,7 @@ struct FavoriteLargeCard: View {
             
             
             LinearGradient(
-                gradient: Gradient(colors: [.clear, .black.opacity(0.8)]),
+                gradient: Gradient(colors: [.clear, Color("Sephia Primary").opacity(0.8)]),
                 startPoint: .center,
                 endPoint: .bottom
             )

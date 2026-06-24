@@ -21,7 +21,7 @@ struct TopRecipeCard: View {
                 .cornerRadius(15)
             
             Text(title)
-                .font(.system(size: 16))
+                .font(.callout)
                 .foregroundColor(Color(.black))
                 .fontWeight(.bold)
                 .padding(.top, 4)

@@ -13,24 +13,24 @@ struct TrendingSectionView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 15) {
             Text("Trending")
-                .font(.system(size: 28))
+                .font(.title)
                 .fontWeight(.bold)
                 .foregroundColor(Color("Sephia Primary"))
             
             LazyVGrid(columns: columns, spacing: 15) {
-                NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cake")) {
+                NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cake", imageName: "Choco1")) {
                     TrendingCard(imageName: "Choco1", title: "Chocolate Cake")
                 }
                 
-                NavigationLink(destination: RecipeDetailView(recipeName: "Brownies")) {
+                NavigationLink(destination: RecipeDetailView(recipeName: "Brownies", imageName: "Brownies")) {
                     TrendingCard(imageName: "Brownies", title: "Brownies")
                 }
                 
-                NavigationLink(destination: RecipeDetailView(recipeName: "Pudding")) {
+                NavigationLink(destination: RecipeDetailView(recipeName: "Pudding", imageName: "Pudding")) {
                     TrendingCard(imageName: "Pudding", title: "Pudding")
                 }
                 
-                NavigationLink(destination: RecipeDetailView(recipeName: "Cookies")) {
+                NavigationLink(destination: RecipeDetailView(recipeName: "Cookies", imageName: "Cookies")) {
                     TrendingCard(imageName: "Cookies", title: "Cookies")
                 }
             }

@@ -21,6 +21,8 @@ struct FavoritesView: View {
                         .font(.largeTitle)
                         .fontWeight(.bold)
                         .foregroundColor(Color("Sephia Primary"))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.3)
                         .padding(.horizontal, 20)
                         .padding(.top, 20)
                         .padding(.bottom, 20)
@@ -28,21 +30,21 @@ struct FavoritesView: View {
                     ScrollView(showsIndicators: false) {
                         VStack(spacing: 24) {
                             
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cake")) {
+                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Ice Cream", imageName: "IceCream")) {
                                 FavoriteLargeCard(imageName: "IceCream", title: "Chocolate Ice Cream")
                             }
                             .buttonStyle(.plain)
                             
                             
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cookies")) {
+                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cookies", imageName: "Cookies")) {
                                 FavoriteLargeCard(imageName: "Cookies", title: "Chocolate Cookies")
                             }
                             
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Pudding")) {
+                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Pudding", imageName: "Pudding")) {
                                 FavoriteLargeCard(imageName: "Pudding", title: "Chocolate Pudding")
                             }
                             
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cheesecake")) {
+                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cheesecake", imageName: "ChocolateCheese")) {
                                 FavoriteLargeCard(imageName: "ChocolateCheese", title: "Chocolate Cheesecake")
                             }
                             

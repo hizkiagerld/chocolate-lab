@@ -26,7 +26,7 @@ struct TrendingCard: View {
             )
             
             Text(title)
-                .font(.system(size: 16))
+                .font(.callout)
                 .fontWeight(.bold)
                 .foregroundColor(Color("TextSplash"))
                 .padding(8)

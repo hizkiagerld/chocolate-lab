@@ -12,6 +12,7 @@ struct SearchBarView: View {
     
     var body: some View {
         HStack {
+            
             Image(systemName: "magnifyingglass")
                 .foregroundColor(.black)
             
