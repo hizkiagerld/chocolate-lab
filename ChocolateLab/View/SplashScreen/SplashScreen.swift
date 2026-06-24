@@ -1,6 +1,5 @@
-//
-//  PersonalInterest.swift
-//  GuitarGuide
+//  SplashScreen.swift
+//  ChocolateLab
 //
 //  Created by Hizkia Gerald Garibaldi on 17/06/26.
 //

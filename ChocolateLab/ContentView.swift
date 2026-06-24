@@ -1,6 +1,5 @@
-//
 //  ContentView.swift
-//  GuitarGuide
+//  ChocolateLab
 //
 //  Created by Hizkia Gerald Garibaldi on 17/06/26.
 //

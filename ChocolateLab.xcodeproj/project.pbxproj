@@ -73,7 +73,7 @@
 			name = ChocolateLab;
 			packageProductDependencies = (
 			);
-			productName = GuitarGuide;
+			productName = ChocolateLab;
 			productReference = B218C1352FE270FE00FCE8E5 /* ChocolateLab.app */;
 			productType = "com.apple.product-type.application";
 		};
