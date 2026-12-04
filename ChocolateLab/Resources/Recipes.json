@@ -1,0 +1,149 @@
+[
+  {
+    "id": "chocolate-cake",
+    "title": "Chocolate Cake",
+    "imageName": "Choco1",
+    "ingredients": [
+      { "name": "All-purpose flour", "amount": "150 g" },
+      { "name": "Granulated sugar", "amount": "180 g" },
+      { "name": "Unsweetened cocoa powder", "amount": "35 g" },
+      { "name": "Baking powder", "amount": "1 tsp" },
+      { "name": "Baking soda", "amount": "1/2 tsp" },
+      { "name": "Fine salt", "amount": "1/4 tsp" },
+      { "name": "Eggs", "amount": "2 large" },
+      { "name": "Buttermilk", "amount": "120 mL" },
+      { "name": "Neutral oil", "amount": "75 mL, plus more for greasing" },
+      { "name": "Hot water", "amount": "100 mL" },
+      { "name": "Dark chocolate, chopped", "amount": "120 g" },
+      { "name": "Heavy cream", "amount": "120 mL" }
+    ],
+    "instructions": [
+      "Heat the oven to 175°C. Grease a 20 cm round pan and line the base with baking paper.",
+      "Whisk the flour, sugar, cocoa, baking powder, baking soda, and salt together.",
+      "Whisk in the eggs, buttermilk, and oil until smooth. Gradually stir in the hot water.",
+      "Pour the batter into the pan and bake for 28 to 35 minutes, until a skewer inserted in the center comes out clean. Cool in the pan for 10 minutes, then transfer to a rack to cool completely.",
+      "Heat the cream until it starts to simmer and pour it over the chopped chocolate. Wait 2 minutes, stir until smooth, and let it cool until spreadable. Spread over the cooled cake."
+    ]
+  },
+  {
+    "id": "steamed-brownies",
+    "title": "Steamed Chocolate Brownies",
+    "imageName": "Brownies",
+    "ingredients": [
+      { "name": "Dark chocolate, chopped", "amount": "120 g" },
+      { "name": "Unsalted butter", "amount": "80 g" },
+      { "name": "Eggs", "amount": "2 large" },
+      { "name": "Granulated sugar", "amount": "130 g" },
+      { "name": "All-purpose flour", "amount": "75 g" },
+      { "name": "Unsweetened cocoa powder", "amount": "15 g" },
+      { "name": "Fine salt", "amount": "1/4 tsp" }
+    ],
+    "instructions": [
+      "Line an 18 cm square pan with baking paper. Bring water in a steamer to a steady simmer.",
+      "Melt the chocolate and butter together in a heatproof bowl over simmering water. Let the mixture cool slightly.",
+      "Whisk the eggs and sugar until slightly foamy. Whisk in the melted chocolate mixture, then fold in the flour, cocoa, and salt.",
+      "Pour into the pan and cover the pan loosely with foil to keep condensation off the batter. Steam for 30 to 40 minutes, until a skewer inserted in the center comes out with moist crumbs.",
+      "Let the brownies cool completely before slicing."
+    ]
+  },
+  {
+    "id": "chocolate-pudding",
+    "title": "Chocolate Pudding",
+    "imageName": "Pudding",
+    "ingredients": [
+      { "name": "Whole milk", "amount": "500 mL" },
+      { "name": "Granulated sugar", "amount": "70 g" },
+      { "name": "Unsweetened cocoa powder", "amount": "25 g" },
+      { "name": "Cornstarch", "amount": "25 g" },
+      { "name": "Fine salt", "amount": "1 pinch" },
+      { "name": "Unsalted butter", "amount": "15 g" },
+      { "name": "Vanilla extract", "amount": "1 tsp" }
+    ],
+    "instructions": [
+      "Whisk the sugar, cocoa, cornstarch, and salt in a saucepan. Add the cold milk gradually, whisking until smooth.",
+      "Cook over medium heat, whisking constantly, until the pudding thickens and starts to bubble. Keep stirring for 1 minute.",
+      "Remove from the heat and stir in the butter and vanilla. Divide among serving cups and cover the surface if you want to prevent a skin.",
+      "Refrigerate for at least 3 hours before serving."
+    ]
+  },
+  {
+    "id": "chocolate-chip-cookies",
+    "title": "Chocolate Chip Cookies",
+    "imageName": "Cookies",
+    "ingredients": [
+      { "name": "Unsalted butter, softened", "amount": "115 g" },
+      { "name": "Light brown sugar", "amount": "100 g" },
+      { "name": "Granulated sugar", "amount": "50 g" },
+      { "name": "Egg", "amount": "1 large" },
+      { "name": "Vanilla extract", "amount": "1 tsp" },
+      { "name": "All-purpose flour", "amount": "170 g" },
+      { "name": "Baking soda", "amount": "1/2 tsp" },
+      { "name": "Fine salt", "amount": "1/4 tsp" },
+      { "name": "Chocolate chips", "amount": "120 g" }
+    ],
+    "instructions": [
+      "Beat the butter and both sugars until creamy. Mix in the egg and vanilla.",
+      "Stir in the flour, baking soda, and salt until no dry streaks remain. Fold in the chocolate chips and chill the dough for 30 minutes.",
+      "Heat the oven to 175°C and line a baking sheet. Scoop the dough into 12 balls and leave about 5 cm between them, baking in batches if needed.",
+      "Bake for 10 to 12 minutes, until the edges are golden. Leave the cookies on the baking sheet for 5 minutes before transferring them to a rack."
+    ]
+  },
+  {
+    "id": "chocolate-ice-cream",
+    "title": "Chocolate Ice Cream",
+    "imageName": "IceCream",
+    "ingredients": [
+      { "name": "Heavy cream, cold", "amount": "480 mL" },
+      { "name": "Sweetened condensed milk", "amount": "395 g" },
+      { "name": "Unsweetened cocoa powder", "amount": "30 g" },
+      { "name": "Vanilla extract", "amount": "1 tsp" },
+      { "name": "Fine salt", "amount": "1 pinch" }
+    ],
+    "instructions": [
+      "Sift the cocoa into the condensed milk. Add the vanilla and salt and stir until smooth.",
+      "Whip the cold cream to soft peaks. Stir a scoop into the chocolate mixture to loosen it, then gently fold in the rest.",
+      "Transfer to a freezer-safe container, cover tightly, and freeze for at least 6 hours. Let it sit at room temperature for a few minutes before scooping."
+    ]
+  },
+  {
+    "id": "chocolate-creme-eggs",
+    "title": "Chocolate Creme Eggs",
+    "imageName": "CremeEgg",
+    "ingredients": [
+      { "name": "Milk chocolate, chopped", "amount": "250 g" },
+      { "name": "Unsalted butter, softened", "amount": "30 g" },
+      { "name": "Light corn syrup", "amount": "30 g" },
+      { "name": "Powdered sugar, sifted", "amount": "120 g" },
+      { "name": "Vanilla extract", "amount": "1/2 tsp" },
+      { "name": "Yellow gel food coloring", "amount": "1 drop" }
+    ],
+    "instructions": [
+      "Melt the chocolate gently, reserving some for sealing. Coat the inside of 12 cavities in an egg-half mold and chill until firm.",
+      "Beat the butter, corn syrup, vanilla, and powdered sugar into a smooth filling. Tint about a quarter of the filling yellow.",
+      "Spoon the white filling into each shell, leaving room at the rim. Press a small ball of yellow filling into the center of six halves.",
+      "Brush the rims with reserved melted chocolate and pair each yellow-filled half with a plain half. Chill until the seams are set."
+    ]
+  },
+  {
+    "id": "chocolate-cheesecake",
+    "title": "Chocolate Cheesecake",
+    "imageName": "ChocolateCheese",
+    "ingredients": [
+      { "name": "Chocolate cookie crumbs", "amount": "180 g" },
+      { "name": "Unsalted butter, melted", "amount": "65 g" },
+      { "name": "Cream cheese, softened", "amount": "500 g" },
+      { "name": "Granulated sugar", "amount": "100 g" },
+      { "name": "Eggs", "amount": "2 large" },
+      { "name": "Vanilla extract", "amount": "1 tsp" },
+      { "name": "Dark chocolate, melted and cooled slightly", "amount": "150 g" },
+      { "name": "Heavy cream", "amount": "80 mL" }
+    ],
+    "instructions": [
+      "Heat the oven to 160°C. Mix the cookie crumbs with the butter and press into the base of a 20 cm springform pan. Bake for 8 minutes and let cool slightly.",
+      "Beat the cream cheese and sugar until smooth. Mix in the eggs one at a time, then add the vanilla and cream.",
+      "Stir the melted chocolate into half of the filling. Spread the chocolate filling over the crust, then gently spoon the plain filling on top.",
+      "Bake for 45 to 55 minutes, until the edges are set and the center still wobbles slightly. Turn off the oven, crack the door open, and let the cake cool inside for 30 minutes.",
+      "Cool completely on a rack, then refrigerate for at least 4 hours before removing the pan ring and slicing."
+    ]
+  }
+]

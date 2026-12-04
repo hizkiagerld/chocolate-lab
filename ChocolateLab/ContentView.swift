@@ -1,32 +1,35 @@
-//  ContentView.swift
-//  ChocolateLab
-//
-//  Created by Hizkia Gerald Garibaldi on 17/06/26.
-//
-
 import SwiftUI
-	
-struct ContentView: View {
-    @State private var isShowingSplash = true
-    var body: some View {
-            ZStack {
-                if isShowingSplash {
-                               SplashScreen()
-                        .transition(.opacity)
-                                   } else {
-                                       MainContainerView()
-                                   }
-                               }
-            .onAppear {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
-                    withAnimation(.easeOut(duration: 0.5)) {
-                        isShowingSplash = false
-                                       }
-                                   }
-                               }
-                           }
-                       }
 
-#Preview {
-    ContentView()
+struct ContentView: View {
+    @Binding var libraryResult: Result<RecipeLibrary, Error>?
+
+    var body: some View {
+        Group {
+            switch libraryResult {
+            case .success(let library):
+                MainContainerView(library: library)
+            case .failure:
+                ContentUnavailableView {
+                    Label("Recipes Unavailable", systemImage: "book.closed")
+                } description: {
+                    Text("ChocolateLab couldn’t open the local recipe library.")
+                } actions: {
+                    Button("Try Again", action: loadLibrary)
+                        .buttonStyle(.borderedProminent)
+                }
+            case nil:
+                ProgressView("Loading Recipes")
+            }
+        }
+        .tint(Color("Sephia Primary"))
+        .task {
+            if libraryResult == nil {
+                loadLibrary()
+            }
+        }
+    }
+
+    private func loadLibrary() {
+        libraryResult = Result { try RecipeLibrary.load() }
+    }
 }

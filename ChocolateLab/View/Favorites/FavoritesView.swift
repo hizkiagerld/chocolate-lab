@@ -1,65 +1,56 @@
-//
-//  FavoritesView.swift
-//  ChocolateLab
-//
-//  Created by Hizkia Gerald Garibaldi on 19/06/26.
-//
-
 import SwiftUI
 
 struct FavoritesView: View {
+    let library: RecipeLibrary
+    @State private var showsRemoveError = false
+
     var body: some View {
-        
-        NavigationStack {
-            ZStack {
-                Color("Background").ignoresSafeArea()
-                
-                VStack(alignment: .leading, spacing: 0) {
-                    
-                    
-                    Text("Saved Recipes")
-                        .font(.largeTitle)
-                        .fontWeight(.bold)
-                        .foregroundColor(Color("Sephia Primary"))
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.3)
-                        .padding(.horizontal, 20)
-                        .padding(.top, 20)
-                        .padding(.bottom, 20)
-                    
-                    ScrollView(showsIndicators: false) {
-                        VStack(spacing: 24) {
-                            
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Ice Cream", imageName: "IceCream")) {
-                                FavoriteLargeCard(imageName: "IceCream", title: "Chocolate Ice Cream")
-                            }
-                            .buttonStyle(.plain)
-                            
-                            
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cookies", imageName: "Cookies")) {
-                                FavoriteLargeCard(imageName: "Cookies", title: "Chocolate Cookies")
-                            }
-                            
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Pudding", imageName: "Pudding")) {
-                                FavoriteLargeCard(imageName: "Pudding", title: "Chocolate Pudding")
-                            }
-                            
-                            NavigationLink(destination: RecipeDetailView(recipeName: "Chocolate Cheesecake", imageName: "ChocolateCheese")) {
-                                FavoriteLargeCard(imageName: "ChocolateCheese", title: "Chocolate Cheesecake")
-                            }
-                            
-                            .buttonStyle(.plain)
-                            
+        Group {
+            if library.savedRecipes.isEmpty {
+                ContentUnavailableView(
+                    "No Saved Recipes",
+                    systemImage: "bookmark",
+                    description: Text("Tap the bookmark on a recipe to find it here later.")
+                )
+            } else {
+                List(library.savedRecipes) { recipe in
+                    NavigationLink {
+                        RecipeDetailView(recipe: recipe, library: library)
+                    } label: {
+                        RecipeRow(recipe: recipe)
+                    }
+                    .swipeActions(edge: .trailing, allowsFullSwipe: false) {
+                        Button(role: .destructive) {
+                            removeFromSaved(recipe)
+                        } label: {
+                            Label("Remove from Saved", systemImage: "trash")
                         }
-                        .padding(.horizontal, 20)
-                        .padding(.bottom, 110)
+                    }
+                    .accessibilityAction(named: Text("Remove from Saved")) {
+                        removeFromSaved(recipe)
                     }
                 }
+                .listStyle(.insetGrouped)
+                .scrollContentBackground(.hidden)
             }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color("Background").ignoresSafeArea())
+        .navigationTitle("Saved Recipes")
+        .alert("Couldn’t Remove Recipe", isPresented: $showsRemoveError) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text("The recipe is still saved. Please try again.")
+        }
     }
-}
 
-#Preview {
-    FavoritesView()
+    private func removeFromSaved(_ recipe: Recipe) {
+        do {
+            try withAnimation {
+                try library.removeFromSaved(recipe)
+            }
+        } catch {
+            showsRemoveError = true
+        }
+    }
 }

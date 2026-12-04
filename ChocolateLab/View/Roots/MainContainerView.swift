@@ -1,36 +1,21 @@
-//
-//  MainContainerView.swift
-//  ChocolateLab
-//
-//  Created by Hizkia Gerald Garibaldi on 19/06/26.
-//
-
 import SwiftUI
 
 struct MainContainerView: View {
+    let library: RecipeLibrary
+
     var body: some View {
         TabView {
-            HomeView()
-                .tabItem{
-                    Image(systemName: "house.fill")
-                    Text("Home")
+            Tab("Recipes", systemImage: "book") {
+                NavigationStack {
+                    HomeView(library: library)
                 }
-                
-            
-            FavoritesView()
-                .tabItem{
-                    Image(systemName: "bookmark.fill")
-                    Text("Favorites")
-                }
-                
-                
-                
-        }
-        
-        .tint(Color("Sephia Primary"))
-    }
-}
+            }
 
-#Preview {
-    MainContainerView()
+            Tab("Saved", systemImage: "bookmark") {
+                NavigationStack {
+                    FavoritesView(library: library)
+                }
+            }
+        }
+    }
 }

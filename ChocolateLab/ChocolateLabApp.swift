@@ -8,9 +8,11 @@ import SwiftUI
 
 @main
 struct ChocolateLabApp: App {
+    @State private var libraryResult: Result<RecipeLibrary, Error>?
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(libraryResult: $libraryResult)
         }
     }
 }
