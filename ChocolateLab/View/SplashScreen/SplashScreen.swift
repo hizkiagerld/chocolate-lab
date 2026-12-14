@@ -19,7 +19,7 @@ struct SplashScreen: View {
         
             
             VStack (spacing: 32){
-                Text("ChocolateLab")
+                Text("Chocolate Lab")
                     .fontWeight(.bold)
                     .font(.system(size: 40))
                     .foregroundStyle(Color("TitleTextSplash"))
