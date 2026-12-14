@@ -8,7 +8,7 @@ Chocolate Lab is a SwiftUI-based iOS app prototype for exploring, creating, and 
 
 ![Pratinjau Chocolate Lab yang menampilkan ikon aplikasi, layar pembuka, dan halaman Home](docs/images/chocolate-lab-preview.png)
 
-## Isi prototipe
+## Prototype contents
 
 - **Home** displays recipe examples in the `Trending`, `Top Recipes`, and `Latest Recipes` sections.
 - **Detail resep** features photos, a list of ingredients, and step-by-step instructions. All details still use the same ingredients and steps as in the example.
@@ -16,7 +16,7 @@ Chocolate Lab is a SwiftUI-based iOS app prototype for exploring, creating, and 
 - **Tambah resep** Open the screen using the `+` button. The screen is still blank.
 - **Favorites** Displays a list of saved recipe examples. The `Save Recipe` button has not yet added the recipe to that list.
 
-## Menjalankan di Xcode
+## Running in Xcode
 
 Use Xcode 26.5 or later and the iOS simulator 26.5 or later.
 
